@@ -1,0 +1,175 @@
+[
+  {
+    "id": "grand-meridian",
+    "name": "QHotel Grand Meridian",
+    "tier": "luxury",
+    "tierLabel": "Luxury Collection",
+    "city": "Singapore",
+    "country": "Singapore",
+    "pricePerNight": 620,
+    "rating": 4.9,
+    "reviews": 2140,
+    "blurb": "A skyline landmark with a rooftop infinity pool, three signature restaurants, and a full-floor spa.",
+    "description": "Perched above Marina Bay, the Grand Meridian is QHotel's flagship luxury property. Every room looks out over the harbor or the city skyline, and the top three floors are given over entirely to spa, pool, and lounge space. It's the property we send first-time visitors to when we want to make an impression.",
+    "amenities": [
+      "Rooftop infinity pool",
+      "Full-floor spa",
+      "3 signature restaurants",
+      "Butler service",
+      "Executive lounge",
+      "Valet parking"
+    ],
+    "image": "https://loremflickr.com/640/480/hotel?lock=201"
+  },
+  {
+    "id": "riviera-palace",
+    "name": "QHotel Riviera Palace",
+    "tier": "luxury",
+    "tierLabel": "Luxury Collection",
+    "city": "Nice",
+    "country": "France",
+    "pricePerNight": 540,
+    "rating": 4.8,
+    "reviews": 1580,
+    "blurb": "A restored Belle \u00c9poque palace on the Promenade des Anglais, steps from the Mediterranean.",
+    "description": "Originally built in 1912 and fully restored in 2019, the Riviera Palace pairs period architecture with modern comfort. Private cabanas line a stretch of beach reserved for guests, and the terrace restaurant has held a regional dining award for six years running.",
+    "amenities": [
+      "Private beach cabanas",
+      "Award-winning terrace restaurant",
+      "Marble spa",
+      "Concierge",
+      "Airport transfer",
+      "Pet friendly"
+    ],
+    "image": "https://loremflickr.com/640/480/hotel?lock=202"
+  },
+  {
+    "id": "midtown",
+    "name": "QHotel Midtown",
+    "tier": "urban",
+    "tierLabel": "Urban",
+    "city": "New York",
+    "country": "United States",
+    "pricePerNight": 310,
+    "rating": 4.6,
+    "reviews": 3960,
+    "blurb": "Business-ready rooms two blocks from Grand Central, built for the traveler who's always on.",
+    "description": "QHotel Midtown is built around the business traveler's schedule: 24-hour business center, express checkout, and a lobby caf\u00e9 that opens at 5am. Meeting rooms on the third floor can be booked by the hour.",
+    "amenities": [
+      "24-hour business center",
+      "Meeting rooms",
+      "Express checkout",
+      "Lobby caf\u00e9",
+      "High-speed Wi-Fi",
+      "Fitness room"
+    ],
+    "image": "https://loremflickr.com/640/480/hotel?lock=203"
+  },
+  {
+    "id": "central-tokyo",
+    "name": "QHotel Central",
+    "tier": "urban",
+    "tierLabel": "Urban",
+    "city": "Tokyo",
+    "country": "Japan",
+    "pricePerNight": 275,
+    "rating": 4.7,
+    "reviews": 2870,
+    "blurb": "Compact, efficient rooms directly connected to Shinjuku Station.",
+    "description": "Built directly above a major transit hub, QHotel Central is designed for guests who want to spend their time in the city, not commuting to it. Rooms are compact but thoughtfully laid out, and the ground floor connects straight into the station concourse.",
+    "amenities": [
+      "Direct station access",
+      "Capsule-efficient rooms",
+      "Vending & convenience floor",
+      "Laundry service",
+      "Multilingual staff"
+    ],
+    "image": "https://loremflickr.com/640/480/hotel?lock=204"
+  },
+  {
+    "id": "coral-bay",
+    "name": "QHotel Coral Bay Resort",
+    "tier": "family",
+    "tierLabel": "Family Resorts",
+    "city": "Canc\u00fan",
+    "country": "Mexico",
+    "pricePerNight": 340,
+    "rating": 4.7,
+    "reviews": 4210,
+    "blurb": "All-inclusive beachfront resort with a dedicated kids' club and three pools.",
+    "description": "Coral Bay is QHotel's largest family resort, with three pools (including a dedicated kids' splash zone), a supervised kids' club, and all-inclusive dining across five restaurants. Connecting rooms are available for larger families.",
+    "amenities": [
+      "All-inclusive dining",
+      "Kids' club",
+      "3 pools",
+      "Connecting rooms",
+      "Snorkeling excursions",
+      "Evening entertainment"
+    ],
+    "image": "https://loremflickr.com/640/480/pool?lock=205"
+  },
+  {
+    "id": "sunview",
+    "name": "QHotel Sunview Family Resort",
+    "tier": "family",
+    "tierLabel": "Family Resorts",
+    "city": "Gold Coast",
+    "country": "Australia",
+    "pricePerNight": 295,
+    "rating": 4.6,
+    "reviews": 1930,
+    "blurb": "Beachfront family resort with a water park and supervised teen lounge.",
+    "description": "Sunview leans into its beach setting with a small on-site water park and direct boardwalk access. A supervised teen lounge gives older kids their own space, separate from the younger kids' club.",
+    "amenities": [
+      "On-site water park",
+      "Teen lounge",
+      "Kids' club",
+      "Beachfront access",
+      "Family suites",
+      "Bike rentals"
+    ],
+    "image": "https://loremflickr.com/640/480/pool?lock=206"
+  },
+  {
+    "id": "express-lisbon",
+    "name": "QHotel Express",
+    "tier": "budget",
+    "tierLabel": "Budget-friendly",
+    "city": "Lisbon",
+    "country": "Portugal",
+    "pricePerNight": 95,
+    "rating": 4.3,
+    "reviews": 1240,
+    "blurb": "Clean, simple rooms in the Alfama district, with breakfast included.",
+    "description": "QHotel Express strips out everything but the essentials: a comfortable bed, reliable Wi-Fi, and a hot breakfast, all in a walkable, historic neighborhood. It's consistently our highest-rated budget property for value.",
+    "amenities": [
+      "Breakfast included",
+      "Free Wi-Fi",
+      "24-hour front desk",
+      "Luggage storage",
+      "Walking-tour desk"
+    ],
+    "image": "https://loremflickr.com/640/480/hotel?lock=207"
+  },
+  {
+    "id": "easystay-bangkok",
+    "name": "QHotel Easystay",
+    "tier": "budget",
+    "tierLabel": "Budget-friendly",
+    "city": "Bangkok",
+    "country": "Thailand",
+    "pricePerNight": 68,
+    "rating": 4.2,
+    "reviews": 980,
+    "blurb": "Compact rooms near the BTS Skytrain, popular with solo travelers.",
+    "description": "Easystay is built for travelers who want a comfortable base and easy transit access, not a lot of extras. A short walk from the BTS Skytrain, it's one of our most-booked properties for solo and first-time visitors to the city.",
+    "amenities": [
+      "Near BTS Skytrain",
+      "Free Wi-Fi",
+      "Shared rooftop terrace",
+      "Tour desk",
+      "Laundry service"
+    ],
+    "image": "https://loremflickr.com/640/480/hotel?lock=208"
+  }
+]

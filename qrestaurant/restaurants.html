@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Restaurants — QRestaurant</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/css/base.css">
+<link rel="stylesheet" href="../qrestaurant/css/theme.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="family-bar">
+    <div class="container family-bar-inner">
+      <span class="family-label">The QEnterprises Family</span>
+      <a href="../qenterprises/index.html">QEnterprises</a>
+      <a href="../qhotel/index.html">QHotel</a>
+      <a href="../qrestaurant/index.html" class="active">QRestaurant</a>
+      <a href="../qretail/index.html">QRetail</a>
+      <a href="../qentertainment/index.html">QEntertainment</a>
+      <a href="../qgym/index.html">QGym</a>
+      <a href="../qmarket/index.html">QMarket</a>
+    </div>
+  </div>
+  <nav class="nav">
+    <a href="../qrestaurant/index.html" class="nav-brand"><span class="q-mark">Q</span> QRestaurant</a>
+    <ul class="nav-links">
+      <li><a href="../qrestaurant/index.html">Home</a></li>
+      <li><a href="../qrestaurant/concepts.html">Concepts</a></li>
+      <li><a href="../qrestaurant/restaurants.html" class="active">Restaurants</a></li>
+      <li><a href="../qrestaurant/reserve.html" class="nav-cta">Reserve a Table</a></li>
+    </ul>
+  </nav>
+</header>
+
+<section class="hero" style="padding: 64px 0;">
+  <div class="container">
+    <div class="eyebrow">Restaurants</div>
+    <h1>A table for every kind of night.</h1>
+    <p>A sample of the QRestaurant portfolio, shown here across all four concepts.</p>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="flex-between" style="margin-bottom: 32px;">
+      <div style="display:flex; gap:10px; flex-wrap:wrap;">
+        <button class="btn btn-outline concept-filter" data-concept="all">All</button>
+        <button class="btn btn-outline concept-filter" data-concept="fine">Fine Dining</button>
+        <button class="btn btn-outline concept-filter" data-concept="casual">Casual</button>
+        <button class="btn btn-outline concept-filter" data-concept="cafe">Café & Bakery</button>
+        <button class="btn btn-outline concept-filter" data-concept="bar">Bar & Lounge</button>
+      </div>
+    </div>
+    <div class="grid grid-3" id="restaurant-grid">
+      <p>Loading restaurants&hellip;</p>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>QRestaurant</h4>
+        <a href="../qrestaurant/concepts.html">Concepts</a>
+        <a href="../qrestaurant/restaurants.html">Restaurants</a>
+        <a href="../qrestaurant/reserve.html">Reserve a Table</a>
+      </div>
+      <div>
+        <h4>QEnterprises Group</h4>
+        <a href="../qenterprises/index.html">Home</a>
+        <a href="../qenterprises/about.html">About</a>
+        <a href="../qenterprises/careers.html">Careers</a>
+        <a href="../qenterprises/brands.html">Our Brands</a>
+      </div>
+      <div>
+        <h4>Support</h4>
+        <a href="../qenterprises/contact.html">Contact Us</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 QRestaurant, a QEnterprises brand.</span>
+      <span>A demo hospitality &amp; lifestyle conglomerate.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="../qrestaurant/js/restaurants.js"></script>
+</body>
+</html>

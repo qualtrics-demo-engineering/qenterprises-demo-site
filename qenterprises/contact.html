@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact — QEnterprises</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/css/base.css">
+<link rel="stylesheet" href="../qenterprises/css/theme.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="family-bar">
+    <div class="container family-bar-inner">
+      <span class="family-label">The QEnterprises Family</span>
+      <a href="../qenterprises/index.html" class="active">QEnterprises</a>
+      <a href="../qhotel/index.html">QHotel</a>
+      <a href="../qrestaurant/index.html">QRestaurant</a>
+      <a href="../qretail/index.html">QRetail</a>
+      <a href="../qentertainment/index.html">QEntertainment</a>
+      <a href="../qgym/index.html">QGym</a>
+      <a href="../qmarket/index.html">QMarket</a>
+    </div>
+  </div>
+  <nav class="nav">
+    <a href="../qenterprises/index.html" class="nav-brand"><span class="q-mark">Q</span> QEnterprises</a>
+    <ul class="nav-links">
+      <li><a href="../qenterprises/index.html">Home</a></li>
+      <li><a href="../qenterprises/brands.html">Our Brands</a></li>
+      <li><a href="../qenterprises/about.html">About</a></li>
+      <li><a href="../qenterprises/sustainability.html">Sustainability</a></li>
+      <li><a href="../qenterprises/careers.html">Careers</a></li>
+      <li><a href="../qenterprises/press.html">Press</a></li>
+      <li><a href="../qenterprises/contact.html" class="nav-cta active">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<section class="hero" style="padding: 64px 0;">
+  <div class="container">
+    <div class="eyebrow">Contact</div>
+    <h1>We'd like to hear from you.</h1>
+    <p>Whether it's a guest question, a media inquiry, or a partnership idea — send it our way.</p>
+  </div>
+</section>
+
+<section>
+  <div class="container grid grid-2">
+    <div>
+      <h2>Send a message</h2>
+      <form id="contact-form">
+        <div class="form-grid">
+          <div class="form-row">
+            <label for="name">Full name</label>
+            <input type="text" id="name" required>
+          </div>
+          <div class="form-row">
+            <label for="email">Email</label>
+            <input type="email" id="email" required>
+          </div>
+        </div>
+        <div class="form-row">
+          <label for="topic">Topic</label>
+          <select id="topic">
+            <option>General inquiry</option>
+            <option>Guest support</option>
+            <option>Media / press</option>
+            <option>Partnerships</option>
+            <option>Careers</option>
+          </select>
+        </div>
+        <div class="form-row">
+          <label for="message">Message</label>
+          <textarea id="message" rows="5" required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary">Send Message</button>
+      </form>
+      <p id="confirmation" style="display:none; margin-top: 16px; color: var(--color-accent-dark); font-weight: 600;">Thanks — a member of our team will follow up shortly.</p>
+    </div>
+    <div>
+      <h2>Group headquarters</h2>
+      <p><strong>QEnterprises Group HQ</strong><br>18 Harbor Row, Suite 900<br>Singapore 018956</p>
+      <p><strong>General inquiries</strong><br>hello@qenterprises.example</p>
+      <p><strong>Press</strong><br>press@qenterprises.example</p>
+      <p><strong>Careers</strong><br>careers@qenterprises.example</p>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>QEnterprises</h4>
+        <a href="../qenterprises/about.html">About Us</a>
+        <a href="../qenterprises/sustainability.html">Sustainability</a>
+        <a href="../qenterprises/careers.html">Careers</a>
+        <a href="../qenterprises/press.html">Press</a>
+      </div>
+      <div>
+        <h4>Our Brands</h4>
+        <a href="../qhotel/index.html">QHotel</a>
+        <a href="../qrestaurant/index.html">QRestaurant</a>
+        <a href="../qretail/index.html">QRetail</a>
+        <a href="../qentertainment/index.html">QEntertainment</a>
+        <a href="../qgym/index.html">QGym</a>
+        <a href="../qmarket/index.html">QMarket</a>
+      </div>
+      <div>
+        <h4>Support</h4>
+        <a href="../qenterprises/contact.html">Contact Us</a>
+        <a href="../qenterprises/contact.html">Locations</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 QEnterprises Group. All rights reserved.</span>
+      <span>A demo hospitality &amp; lifestyle conglomerate.</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+document.getElementById('contact-form').addEventListener('submit', function (e) {
+  e.preventDefault();
+  document.getElementById('confirmation').style.display = 'block';
+  this.reset();
+});
+</script>
+
+</body>
+</html>

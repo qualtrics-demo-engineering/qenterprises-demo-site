@@ -1,0 +1,162 @@
+[
+  {
+    "id": "meridian-boutique",
+    "name": "Meridian Boutique",
+    "category": "boutique",
+    "categoryLabel": "Boutique",
+    "city": "Singapore",
+    "country": "Singapore",
+    "priceRange": "$$$$",
+    "rating": 4.8,
+    "reviews": 640,
+    "blurb": "Curated designer resortwear on the Grand Meridian's ground floor.",
+    "description": "Meridian Boutique carries a rotating selection of resortwear and accessories from independent designers across Southeast Asia, alongside a small permanent collection of QRetail's own label.",
+    "featuredProducts": [
+      "Designer resortwear",
+      "QRetail signature accessories line",
+      "Personal styling by appointment",
+      "Made-to-measure tailoring"
+    ],
+    "image": "https://loremflickr.com/640/480/fashion?lock=221"
+  },
+  {
+    "id": "riviera-atelier",
+    "name": "Riviera Atelier",
+    "category": "boutique",
+    "categoryLabel": "Boutique",
+    "city": "Nice",
+    "country": "France",
+    "priceRange": "$$$$",
+    "rating": 4.9,
+    "reviews": 410,
+    "blurb": "French leather goods and jewelry inside the Riviera Palace.",
+    "description": "Riviera Atelier partners with three generations of a Proven\u00e7al leather workshop for its handbag line, alongside a small, well-edited jewelry counter.",
+    "featuredProducts": [
+      "Hand-stitched leather goods",
+      "Fine jewelry counter",
+      "Engraving service",
+      "Gift wrapping"
+    ],
+    "image": "https://loremflickr.com/640/480/fashion?lock=222"
+  },
+  {
+    "id": "midtown-dutyfree",
+    "name": "Midtown Duty-Free",
+    "category": "dutyfree",
+    "categoryLabel": "Duty-Free",
+    "city": "New York",
+    "country": "United States",
+    "priceRange": "$$$",
+    "rating": 4.4,
+    "reviews": 980,
+    "blurb": "Fragrance, spirits, and electronics for the traveler headed to the airport.",
+    "description": "Midtown Duty-Free is built for the guest packing for a flight: fragrance, spirits, and a compact electronics counter, with express checkout timed to airport shuttle departures.",
+    "featuredProducts": [
+      "Fragrance & cosmetics",
+      "Spirits & confectionery",
+      "Travel electronics",
+      "Express checkout"
+    ],
+    "image": "https://loremflickr.com/640/480/perfume?lock=223"
+  },
+  {
+    "id": "shinjuku-dutyfree",
+    "name": "Shinjuku Duty-Free",
+    "category": "dutyfree",
+    "categoryLabel": "Duty-Free",
+    "city": "Tokyo",
+    "country": "Japan",
+    "priceRange": "$$$",
+    "rating": 4.6,
+    "reviews": 1120,
+    "blurb": "Japanese cosmetics and confectionery, connected to the station concourse.",
+    "description": "Shinjuku Duty-Free specializes in Japanese skincare and confectionery gift sets, a frequent last stop for guests heading to the airport via the connected train line.",
+    "featuredProducts": [
+      "Japanese skincare",
+      "Gift-boxed confectionery",
+      "Tax-free processing",
+      "Multilingual staff"
+    ],
+    "image": "https://loremflickr.com/640/480/perfume?lock=224"
+  },
+  {
+    "id": "coral-essentials",
+    "name": "Coral Bay Essentials",
+    "category": "essentials",
+    "categoryLabel": "Resort Essentials",
+    "city": "Canc\u00fan",
+    "country": "Mexico",
+    "priceRange": "$$",
+    "rating": 4.5,
+    "reviews": 1340,
+    "blurb": "Swimwear, sunscreen, and everything you forgot to pack.",
+    "description": "Coral Bay Essentials stocks exactly what a beach resort forgets to bring: reef-safe sunscreen, swimwear in every size, beach toys, and phone chargers.",
+    "featuredProducts": [
+      "Reef-safe sunscreen",
+      "Swimwear",
+      "Beach gear rentals",
+      "Phone chargers & adapters"
+    ],
+    "image": "https://loremflickr.com/640/480/beach?lock=225"
+  },
+  {
+    "id": "sunview-essentials",
+    "name": "Sunview Essentials",
+    "category": "essentials",
+    "categoryLabel": "Resort Essentials",
+    "city": "Gold Coast",
+    "country": "Australia",
+    "priceRange": "$$",
+    "rating": 4.4,
+    "reviews": 760,
+    "blurb": "Boardwalk shop for sunscreen, water shoes, and souvenirs.",
+    "description": "Sunview Essentials sits at the entrance to the water park, selling the practical items families need on a beach day, plus a genuinely fun souvenir wall for kids.",
+    "featuredProducts": [
+      "Sunscreen & rash guards",
+      "Water shoes",
+      "Kids' souvenirs",
+      "Disposable cameras"
+    ],
+    "image": "https://loremflickr.com/640/480/beach?lock=226"
+  },
+  {
+    "id": "qretail-online",
+    "name": "QRetail Online",
+    "category": "online",
+    "categoryLabel": "Online Exclusive",
+    "city": "Global",
+    "country": "Worldwide Shipping",
+    "priceRange": "$$",
+    "rating": 4.3,
+    "reviews": 2210,
+    "blurb": "The full QRetail catalog, shipped anywhere QHotel operates.",
+    "description": "QRetail Online carries the group's own label alongside exclusive collaborations with in-store boutique brands, with delivery direct to any QHotel property for guests arriving later in their trip.",
+    "featuredProducts": [
+      "QRetail signature label",
+      "In-store exclusive collaborations",
+      "Ship-to-hotel delivery",
+      "Loyalty points on every order"
+    ],
+    "image": "https://loremflickr.com/640/480/shopping?lock=227"
+  },
+  {
+    "id": "qretail-outlet",
+    "name": "QRetail Outlet",
+    "category": "online",
+    "categoryLabel": "Online Exclusive",
+    "city": "Global",
+    "country": "Worldwide Shipping",
+    "priceRange": "$",
+    "rating": 4.1,
+    "reviews": 1580,
+    "blurb": "End-of-season boutique pieces at outlet pricing, online only.",
+    "description": "QRetail Outlet clears end-of-season inventory from every boutique location at a steep discount, refreshed weekly and available only through the online store.",
+    "featuredProducts": [
+      "End-of-season boutique pieces",
+      "Weekly new markdowns",
+      "Outlet-only bundles",
+      "Free returns"
+    ],
+    "image": "https://loremflickr.com/640/480/shopping?lock=228"
+  }
+]

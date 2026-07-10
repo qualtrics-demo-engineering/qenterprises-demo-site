@@ -1,0 +1,162 @@
+[
+  {
+    "id": "meridian-spa",
+    "name": "Meridian Spa",
+    "category": "spa",
+    "categoryLabel": "Spa & Wellness",
+    "city": "Singapore",
+    "country": "Singapore",
+    "priceRange": "$$$$",
+    "rating": 4.9,
+    "reviews": 720,
+    "blurb": "A full floor of treatment rooms atop the Grand Meridian, with a signature 90-minute ritual.",
+    "description": "Meridian Spa occupies an entire floor of the Grand Meridian, with treatment rooms overlooking the harbor. The signature ritual blends techniques from four regional traditions and runs 90 minutes.",
+    "highlights": [
+      "Signature 90-minute ritual",
+      "Harbor-view treatment rooms",
+      "Couples suites",
+      "Post-treatment lounge with tea service"
+    ],
+    "image": "https://loremflickr.com/640/480/spa?lock=231"
+  },
+  {
+    "id": "riviera-spa",
+    "name": "Riviera Marble Spa",
+    "category": "spa",
+    "categoryLabel": "Spa & Wellness",
+    "city": "Nice",
+    "country": "France",
+    "priceRange": "$$$$",
+    "rating": 4.8,
+    "reviews": 540,
+    "blurb": "Belle \u00c9poque marble baths inside the Riviera Palace.",
+    "description": "Riviera Marble Spa restored the hotel's original 1912 marble baths, pairing them with a modern treatment menu. It's the most-booked add-on for guests staying three nights or longer.",
+    "highlights": [
+      "Restored 1912 marble baths",
+      "Hammam experience",
+      "Facial treatment bar",
+      "Private cabana rentals"
+    ],
+    "image": "https://loremflickr.com/640/480/spa?lock=232"
+  },
+  {
+    "id": "midtown-live",
+    "name": "Midtown Live",
+    "category": "events",
+    "categoryLabel": "Live Events",
+    "city": "New York",
+    "country": "United States",
+    "priceRange": "$$$",
+    "rating": 4.6,
+    "reviews": 1340,
+    "blurb": "A 400-seat venue hosting jazz, comedy, and small-format concerts.",
+    "description": "Midtown Live books a rotating lineup of jazz trios, comedy nights, and small concerts in a 400-seat room just off the hotel lobby, with dinner-and-show packages available through QRestaurant.",
+    "highlights": [
+      "400-seat venue",
+      "Rotating live lineup",
+      "Dinner-and-show packages",
+      "Full bar service"
+    ],
+    "image": "https://loremflickr.com/640/480/concert?lock=233"
+  },
+  {
+    "id": "coral-bay-stage",
+    "name": "Coral Bay Beach Stage",
+    "category": "events",
+    "categoryLabel": "Live Events",
+    "city": "Canc\u00fan",
+    "country": "Mexico",
+    "priceRange": "$$",
+    "rating": 4.7,
+    "reviews": 1620,
+    "blurb": "Nightly beachfront music and fire shows at Coral Bay Resort.",
+    "description": "The Beach Stage runs programming every night of the week \u2014 local musicians early, a fire show after dark. It's the social center of the resort after dinner.",
+    "highlights": [
+      "Nightly live music",
+      "Weekend fire shows",
+      "Beachfront seating",
+      "Family-friendly early sets"
+    ],
+    "image": "https://loremflickr.com/640/480/concert?lock=234"
+  },
+  {
+    "id": "central-cinema",
+    "name": "QCinema Central",
+    "category": "cinema",
+    "categoryLabel": "Cinema",
+    "city": "Tokyo",
+    "country": "Japan",
+    "priceRange": "$$",
+    "rating": 4.5,
+    "reviews": 980,
+    "blurb": "A boutique 3-screen cinema inside QHotel Central, first-run titles with subtitles.",
+    "description": "QCinema Central runs first-run international titles with English and Japanese subtitles on all three screens, a rarity outside major multiplexes \u2014 popular with hotel guests and locals alike.",
+    "highlights": [
+      "3 screens, first-run titles",
+      "Dual-subtitle screenings",
+      "Reserved recliner seating",
+      "Snack bar with local and Western options"
+    ],
+    "image": "https://loremflickr.com/640/480/cinema?lock=235"
+  },
+  {
+    "id": "sunview-cinema",
+    "name": "Sunview Outdoor Cinema",
+    "category": "cinema",
+    "categoryLabel": "Cinema",
+    "city": "Gold Coast",
+    "country": "Australia",
+    "priceRange": "$",
+    "rating": 4.4,
+    "reviews": 710,
+    "blurb": "Beanbag seating and a big screen on the resort lawn, three nights a week.",
+    "description": "Sunview's outdoor cinema runs family films on the resort lawn three nights a week, with beanbags, blankets, and a popcorn cart \u2014 no ticket required for resort guests.",
+    "highlights": [
+      "Free for resort guests",
+      "Family-film lineup",
+      "Beanbag & blanket seating",
+      "Popcorn cart"
+    ],
+    "image": "https://loremflickr.com/640/480/cinema?lock=236"
+  },
+  {
+    "id": "coral-kids-club",
+    "name": "Coral Bay Kids' Club",
+    "category": "kids",
+    "categoryLabel": "Kids Club",
+    "city": "Canc\u00fan",
+    "country": "Mexico",
+    "priceRange": "Included",
+    "rating": 4.8,
+    "reviews": 1890,
+    "blurb": "Supervised, age-grouped activities from 9am to 9pm, included with any stay.",
+    "description": "Coral Bay's Kids' Club splits activities by age group, from toddler sensory play to a teen lounge with its own entrance. Staff-to-child ratios are kept well under industry standard.",
+    "highlights": [
+      "Age-grouped programming",
+      "9am\u20139pm supervised care",
+      "Teen lounge with separate entrance",
+      "Included with any stay"
+    ],
+    "image": "https://loremflickr.com/640/480/playground?lock=237"
+  },
+  {
+    "id": "sunview-teen-lounge",
+    "name": "Sunview Teen Lounge",
+    "category": "kids",
+    "categoryLabel": "Kids Club",
+    "city": "Gold Coast",
+    "country": "Australia",
+    "priceRange": "Included",
+    "rating": 4.5,
+    "reviews": 620,
+    "blurb": "A dedicated hangout space for guests aged 13-17, separate from the younger kids' club.",
+    "description": "The Teen Lounge gives older kids their own space \u2014 gaming consoles, a mocktail bar, and supervised but hands-off staffing that respects that teenagers don't want a kids' club.",
+    "highlights": [
+      "Ages 13-17 only",
+      "Gaming consoles",
+      "Mocktail bar",
+      "Supervised, low-intervention staffing"
+    ],
+    "image": "https://loremflickr.com/640/480/playground?lock=238"
+  }
+]

@@ -1,0 +1,12 @@
+/* QRestaurant — deep burgundy & warm amber, distinct from QEnterprises navy/gold and QHotel teal/terracotta */
+:root {
+  --color-primary: #4a1518;
+  --color-primary-dark: #330f11;
+  --color-accent: #d99a44;
+  --color-accent-dark: #b97e2c;
+}
+
+.card-media.concept-fine    { background-image: linear-gradient(135deg, #6b2a2e, #3f181a); }
+.card-media.concept-casual  { background-image: linear-gradient(135deg, #8a5a2e, #5c3b1c); }
+.card-media.concept-cafe    { background-image: linear-gradient(135deg, #5c4530, #3a2c1e); }
+.card-media.concept-bar     { background-image: linear-gradient(135deg, #2e2430, #1c1620); }

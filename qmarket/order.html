@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Order Delivery — QMarket</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/css/base.css">
+<link rel="stylesheet" href="../qmarket/css/theme.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="family-bar">
+    <div class="container family-bar-inner">
+      <span class="family-label">The QEnterprises Family</span>
+      <a href="../qenterprises/index.html">QEnterprises</a>
+      <a href="../qhotel/index.html">QHotel</a>
+      <a href="../qrestaurant/index.html">QRestaurant</a>
+      <a href="../qretail/index.html">QRetail</a>
+      <a href="../qentertainment/index.html">QEntertainment</a>
+      <a href="../qgym/index.html">QGym</a>
+      <a href="../qmarket/index.html" class="active">QMarket</a>
+    </div>
+  </div>
+  <nav class="nav">
+    <a href="../qmarket/index.html" class="nav-brand"><span class="q-mark">Q</span> QMarket</a>
+    <ul class="nav-links">
+      <li><a href="../qmarket/index.html">Home</a></li>
+      <li><a href="../qmarket/departments.html">Departments</a></li>
+      <li><a href="../qmarket/stores.html">Stores</a></li>
+      <li><a href="../qmarket/order.html" class="nav-cta active">Order Delivery</a></li>
+    </ul>
+  </nav>
+</header>
+
+<section class="hero" style="padding: 64px 0;">
+  <div class="container">
+    <div class="eyebrow">Order Delivery</div>
+    <h1>Order delivery to your room.</h1>
+    <p>Pick a store, your room, and a delivery time. This is a demo order form — no order will actually be placed.</p>
+  </div>
+</section>
+
+<section>
+  <div class="container" style="max-width: 640px;">
+    <form id="order-form">
+      <div class="form-row">
+        <label for="store-select">Store</label>
+        <select id="store-select" required>
+          <option>Loading stores&hellip;</option>
+        </select>
+      </div>
+      <div class="form-grid">
+        <div class="form-row">
+          <label for="order-room">Room number</label>
+          <input type="text" id="order-room" required>
+        </div>
+        <div class="form-row">
+          <label for="order-time">Delivery time</label>
+          <input type="time" id="order-time" required>
+        </div>
+      </div>
+      <div class="form-grid">
+        <div class="form-row">
+          <label for="order-name">Full name</label>
+          <input type="text" id="order-name" required>
+        </div>
+        <div class="form-row">
+          <label for="order-email">Email</label>
+          <input type="email" id="order-email" required>
+        </div>
+      </div>
+      <button type="submit" class="btn btn-primary">Request Delivery</button>
+    </form>
+    <div id="order-summary" class="card" style="display:none; margin-top: 24px; padding: 20px;"></div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>QMarket</h4>
+        <a href="../qmarket/departments.html">Departments</a>
+        <a href="../qmarket/stores.html">Stores</a>
+        <a href="../qmarket/order.html">Order Delivery</a>
+      </div>
+      <div>
+        <h4>QEnterprises Group</h4>
+        <a href="../qenterprises/index.html">Home</a>
+        <a href="../qenterprises/about.html">About</a>
+        <a href="../qenterprises/careers.html">Careers</a>
+        <a href="../qenterprises/brands.html">Our Brands</a>
+      </div>
+      <div>
+        <h4>Support</h4>
+        <a href="../qenterprises/contact.html">Contact Us</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 QMarket, a QEnterprises brand.</span>
+      <span>A demo hospitality &amp; lifestyle conglomerate.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="../qmarket/js/stores.js"></script>
+</body>
+</html>

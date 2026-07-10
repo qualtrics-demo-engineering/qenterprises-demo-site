@@ -1,0 +1,162 @@
+[
+  {
+    "id": "azure-terrace",
+    "name": "Azure Terrace",
+    "concept": "fine",
+    "conceptLabel": "Fine Dining",
+    "city": "Singapore",
+    "country": "Singapore",
+    "priceRange": "$$$$",
+    "rating": 4.9,
+    "reviews": 1120,
+    "blurb": "Tasting-menu fine dining on the same rooftop as the Grand Meridian's infinity pool.",
+    "description": "Azure Terrace is QRestaurant's most decorated location, holding a regional dining award for three consecutive years. The nine-course tasting menu changes seasonally and is built entirely around local seafood and produce sourced within 100 miles of the city.",
+    "menuHighlights": [
+      "Nine-course tasting menu",
+      "Local seafood focus",
+      "Wine pairing by our in-house sommelier",
+      "Private dining room for up to 12"
+    ],
+    "image": "https://loremflickr.com/640/480/restaurant?lock=211"
+  },
+  {
+    "id": "maison-riviera",
+    "name": "Maison Riviera",
+    "concept": "fine",
+    "conceptLabel": "Fine Dining",
+    "city": "Nice",
+    "country": "France",
+    "priceRange": "$$$$",
+    "rating": 4.8,
+    "reviews": 940,
+    "blurb": "Classic French technique on a terrace overlooking the Mediterranean.",
+    "description": "Housed inside the Riviera Palace, Maison Riviera pairs classical French cooking with an unbeatable view. The kitchen is led by a chef who trained in Lyon for a decade before joining QRestaurant.",
+    "menuHighlights": [
+      "Classic French tasting menu",
+      "Terrace seating",
+      "Extensive Burgundy wine list",
+      "Seasonal tableside preparations"
+    ],
+    "image": "https://loremflickr.com/640/480/restaurant?lock=212"
+  },
+  {
+    "id": "midtown-grill",
+    "name": "Midtown Grill",
+    "concept": "casual",
+    "conceptLabel": "Casual",
+    "city": "New York",
+    "country": "United States",
+    "priceRange": "$$$",
+    "rating": 4.5,
+    "reviews": 2680,
+    "blurb": "A dependable steak-and-seafood grill built for business dinners that need to move quickly.",
+    "description": "Midtown Grill exists for guests who want a proper sit-down meal without a two-hour commitment. The kitchen guarantees entr\u00e9es within 20 minutes of ordering during the weekday dinner rush.",
+    "menuHighlights": [
+      "20-minute entr\u00e9e guarantee",
+      "Steak & seafood menu",
+      "Full bar",
+      "Private booths for meetings"
+    ],
+    "image": "https://loremflickr.com/640/480/restaurant?lock=213"
+  },
+  {
+    "id": "shinjuku-kitchen",
+    "name": "Shinjuku Kitchen",
+    "concept": "casual",
+    "conceptLabel": "Casual",
+    "city": "Tokyo",
+    "country": "Japan",
+    "priceRange": "$$",
+    "rating": 4.7,
+    "reviews": 1830,
+    "blurb": "Fast, satisfying izakaya-style plates just off the QHotel Central lobby.",
+    "description": "Shinjuku Kitchen serves small izakaya plates designed for sharing, alongside a short but well-chosen sake list. It's one of QRestaurant's busiest locations, thanks to direct foot traffic from the connected hotel and train station.",
+    "menuHighlights": [
+      "Izakaya-style shared plates",
+      "Curated sake list",
+      "Counter seating",
+      "Late-night hours"
+    ],
+    "image": "https://loremflickr.com/640/480/restaurant?lock=214"
+  },
+  {
+    "id": "harbor-bakery",
+    "name": "Harbor Bakery & Caf\u00e9",
+    "concept": "cafe",
+    "conceptLabel": "Caf\u00e9 & Bakery",
+    "city": "Lisbon",
+    "country": "Portugal",
+    "priceRange": "$",
+    "rating": 4.6,
+    "reviews": 1470,
+    "blurb": "Fresh-baked pastries and strong coffee, steps from QHotel Express.",
+    "description": "Harbor Bakery bakes everything on-site starting at 4am, including the past\u00e9is de nata that regulars specifically travel for. Simple, fast, and consistently good.",
+    "menuHighlights": [
+      "Fresh-baked past\u00e9is de nata",
+      "Specialty coffee",
+      "Grab-and-go breakfast",
+      "Outdoor seating"
+    ],
+    "image": "https://loremflickr.com/640/480/cafe?lock=215"
+  },
+  {
+    "id": "bangkok-brew",
+    "name": "Bangkok Brew House",
+    "concept": "cafe",
+    "conceptLabel": "Caf\u00e9 & Bakery",
+    "city": "Bangkok",
+    "country": "Thailand",
+    "priceRange": "$",
+    "rating": 4.4,
+    "reviews": 860,
+    "blurb": "A quiet coffee stop with reliable Wi-Fi, popular with solo travelers.",
+    "description": "Bangkok Brew House is built for guests who need a laptop-friendly table and a good flat white more than a full meal. It shares a building with QHotel Easystay.",
+    "menuHighlights": [
+      "Specialty coffee",
+      "Light breakfast menu",
+      "Free Wi-Fi",
+      "Laptop-friendly seating"
+    ],
+    "image": "https://loremflickr.com/640/480/cafe?lock=216"
+  },
+  {
+    "id": "coral-lounge",
+    "name": "Coral Lounge",
+    "concept": "bar",
+    "conceptLabel": "Bar & Lounge",
+    "city": "Canc\u00fan",
+    "country": "Mexico",
+    "priceRange": "$$",
+    "rating": 4.7,
+    "reviews": 1980,
+    "blurb": "Swim-up bar and evening entertainment at the Coral Bay Resort.",
+    "description": "Coral Lounge anchors the resort's evening programming, with a swim-up bar by day and live music most nights. Non-alcoholic cocktails get equal billing on the menu.",
+    "menuHighlights": [
+      "Swim-up bar",
+      "Nightly live music",
+      "Full cocktail & mocktail menu",
+      "Poolside service"
+    ],
+    "image": "https://loremflickr.com/640/480/bar?lock=217"
+  },
+  {
+    "id": "sunview-social",
+    "name": "Sunview Social",
+    "concept": "bar",
+    "conceptLabel": "Bar & Lounge",
+    "city": "Gold Coast",
+    "country": "Australia",
+    "priceRange": "$$",
+    "rating": 4.5,
+    "reviews": 1120,
+    "blurb": "Boardwalk bar with a dedicated teen mocktail menu, next to Sunview Family Resort.",
+    "description": "Sunview Social sits right on the boardwalk connecting to the water park, with a menu split evenly between adult cocktails and a genuinely good mocktail list for the teen lounge crowd.",
+    "menuHighlights": [
+      "Boardwalk seating",
+      "Teen mocktail menu",
+      "Weekend DJ sets",
+      "Light bar snacks"
+    ],
+    "image": "https://loremflickr.com/640/480/bar?lock=218"
+  }
+]

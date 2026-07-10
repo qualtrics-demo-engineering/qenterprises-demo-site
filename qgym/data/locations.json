@@ -1,0 +1,162 @@
+[
+  {
+    "id": "meridian-fitness",
+    "name": "QGym Meridian",
+    "program": "classes",
+    "programLabel": "Classes",
+    "city": "Singapore",
+    "country": "Singapore",
+    "priceRange": "$$$",
+    "rating": 4.8,
+    "reviews": 480,
+    "blurb": "Skyline studio classes, from sunrise yoga to HIIT, on the Grand Meridian's fitness floor.",
+    "description": "QGym Meridian runs a full class schedule from 6am to 8pm, with a rooftop studio used for sunrise yoga sessions. Non-hotel-guest memberships are available for locals.",
+    "highlights": [
+      "Sunrise rooftop yoga",
+      "HIIT & strength classes",
+      "Certified instructors",
+      "Local membership available"
+    ],
+    "image": "https://loremflickr.com/640/480/yoga?lock=241"
+  },
+  {
+    "id": "riviera-fitness",
+    "name": "QGym Riviera",
+    "program": "classes",
+    "programLabel": "Classes",
+    "city": "Nice",
+    "country": "France",
+    "priceRange": "$$$",
+    "rating": 4.6,
+    "reviews": 310,
+    "blurb": "Pilates and barre classes with sea views, inside the Riviera Palace.",
+    "description": "QGym Riviera focuses on low-impact strength and mobility work \u2014 Pilates, barre, and mat classes \u2014 in a studio with floor-to-ceiling windows facing the Mediterranean.",
+    "highlights": [
+      "Pilates & barre classes",
+      "Sea-view studio",
+      "Small class sizes",
+      "Mat and equipment provided"
+    ],
+    "image": "https://loremflickr.com/640/480/yoga?lock=242"
+  },
+  {
+    "id": "midtown-training",
+    "name": "QGym Midtown",
+    "program": "training",
+    "programLabel": "Personal Training",
+    "city": "New York",
+    "country": "United States",
+    "priceRange": "$$$$",
+    "rating": 4.7,
+    "reviews": 640,
+    "blurb": "One-on-one training built around a business traveler's schedule, including 5am sessions.",
+    "description": "QGym Midtown specializes in one-on-one personal training slots as early as 5am, aimed squarely at guests who need a workout before a full day of meetings.",
+    "highlights": [
+      "5am\u20139pm training slots",
+      "Certified personal trainers",
+      "In-room equipment delivery",
+      "Nutrition consultations"
+    ],
+    "image": "https://loremflickr.com/640/480/gym?lock=243"
+  },
+  {
+    "id": "central-training",
+    "name": "QGym Central",
+    "program": "training",
+    "programLabel": "Personal Training",
+    "city": "Tokyo",
+    "country": "Japan",
+    "priceRange": "$$$",
+    "rating": 4.6,
+    "reviews": 390,
+    "blurb": "Compact, efficient one-on-one sessions steps from the Shinjuku Station concourse.",
+    "description": "QGym Central packs a full training studio into a small footprint, with 45-minute one-on-one sessions designed to fit into a layover or a single night's stay.",
+    "highlights": [
+      "45-minute training sessions",
+      "Compact equipment studio",
+      "English & Japanese-speaking trainers",
+      "Same-day booking"
+    ],
+    "image": "https://loremflickr.com/640/480/gym?lock=244"
+  },
+  {
+    "id": "coral-daypass",
+    "name": "QGym Coral Bay",
+    "program": "daypass",
+    "programLabel": "Open Gym / Day Pass",
+    "city": "Canc\u00fan",
+    "country": "Mexico",
+    "priceRange": "$$",
+    "rating": 4.5,
+    "reviews": 720,
+    "blurb": "Open-access gym floor included with any Coral Bay Resort stay.",
+    "description": "The Coral Bay gym floor is included with every stay, open 24 hours, with a full range of cardio and free weight equipment plus an outdoor functional training area.",
+    "highlights": [
+      "24-hour access",
+      "Included with any stay",
+      "Outdoor functional training area",
+      "Towel service"
+    ],
+    "image": "https://loremflickr.com/640/480/gym?lock=245"
+  },
+  {
+    "id": "lisbon-daypass",
+    "name": "QGym Express",
+    "program": "daypass",
+    "programLabel": "Open Gym / Day Pass",
+    "city": "Lisbon",
+    "country": "Portugal",
+    "priceRange": "$",
+    "rating": 4.2,
+    "reviews": 260,
+    "blurb": "A compact but well-equipped gym floor at QHotel Express, day passes available to non-guests.",
+    "description": "QGym Express keeps things simple: a compact floor with essential cardio and strength equipment, open to hotel guests and available as a day pass to anyone staying nearby.",
+    "highlights": [
+      "Day passes for non-guests",
+      "Essential cardio & strength equipment",
+      "Open 6am\u201310pm",
+      "Locker rooms with showers"
+    ],
+    "image": "https://loremflickr.com/640/480/gym?lock=246"
+  },
+  {
+    "id": "meridian-recovery",
+    "name": "QGym Recovery Suite, Singapore",
+    "program": "recovery",
+    "programLabel": "Recovery & Wellness",
+    "city": "Singapore",
+    "country": "Singapore",
+    "priceRange": "$$$",
+    "rating": 4.8,
+    "reviews": 340,
+    "blurb": "Cold plunge, sauna, and compression therapy alongside the Meridian fitness floor.",
+    "description": "The Recovery Suite pairs a traditional sauna and cold plunge with modern compression therapy chairs, positioned as a post-workout (or post-flight) reset for guests.",
+    "highlights": [
+      "Cold plunge & sauna",
+      "Compression therapy chairs",
+      "Guided breathwork sessions",
+      "Open to spa guests too"
+    ],
+    "image": "https://loremflickr.com/640/480/sauna?lock=247"
+  },
+  {
+    "id": "midtown-recovery",
+    "name": "QGym Recovery Suite, New York",
+    "program": "recovery",
+    "programLabel": "Recovery & Wellness",
+    "city": "New York",
+    "country": "United States",
+    "priceRange": "$$$",
+    "rating": 4.6,
+    "reviews": 210,
+    "blurb": "A quiet recovery room with infrared sauna, tucked behind the Midtown training studio.",
+    "description": "A smaller-footprint version of the Recovery Suite concept, built around a single infrared sauna and a stretching area, aimed at business travelers fitting recovery into a tight schedule.",
+    "highlights": [
+      "Infrared sauna",
+      "Guided stretching area",
+      "30-minute booking slots",
+      "Open early and late"
+    ],
+    "image": "https://loremflickr.com/640/480/sauna?lock=248"
+  }
+]

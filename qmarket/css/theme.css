@@ -1,0 +1,12 @@
+/* QMarket — deep forest green & warm terracotta */
+:root {
+  --color-primary: #1f3d2c;
+  --color-primary-dark: #14291d;
+  --color-accent: #d97b3f;
+  --color-accent-dark: #b8632c;
+}
+
+.card-media.department-produce     { background-image: linear-gradient(135deg, #3a5c34, #24391f); }
+.card-media.department-pantry      { background-image: linear-gradient(135deg, #5c4a2e, #3a2f1c); }
+.card-media.department-wine        { background-image: linear-gradient(135deg, #4a2430, #2e161c); }
+.card-media.department-readytoeat  { background-image: linear-gradient(135deg, #2e4a4a, #1c2e2e); }

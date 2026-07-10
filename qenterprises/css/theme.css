@@ -1,0 +1,14 @@
+/* QEnterprises — navy & gold, the group's own corporate identity */
+:root {
+  --color-primary: #101828;
+  --color-primary-dark: #0a0f18;
+  --color-accent: #c9a227;
+  --color-accent-dark: #a9860f;
+}
+
+.card-media.brand-hotel   { background-image: linear-gradient(135deg, #0f3d3e, #0a2b2c); }
+.card-media.brand-restaurant { background-image: linear-gradient(135deg, #7a2e2e, #551f1f); }
+.card-media.brand-retail  { background-image: linear-gradient(135deg, #4a3b6b, #332750); }
+.card-media.brand-entertainment { background-image: linear-gradient(135deg, #6b3b12, #4a280c); }
+.card-media.brand-gym     { background-image: linear-gradient(135deg, #1f5c3b, #143d27); }
+.card-media.brand-market  { background-image: linear-gradient(135deg, #2c5f6b, #1c4148); }

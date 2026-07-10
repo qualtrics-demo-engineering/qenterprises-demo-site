@@ -1,0 +1,162 @@
+[
+  {
+    "id": "meridian-market",
+    "name": "QMarket Meridian",
+    "department": "produce",
+    "departmentLabel": "Produce & Deli",
+    "city": "Singapore",
+    "country": "Singapore",
+    "priceRange": "$$$",
+    "rating": 4.7,
+    "reviews": 390,
+    "blurb": "A full fresh produce and deli counter on the Grand Meridian's lobby level.",
+    "description": "QMarket Meridian stocks fresh produce flown in daily and a deli counter that prepares made-to-order sandwiches and poke bowls, popular with guests who want a quick, healthy meal without a restaurant sit-down.",
+    "departmentHighlights": [
+      "Daily fresh produce",
+      "Made-to-order deli counter",
+      "Poke bowl bar",
+      "Room delivery available"
+    ],
+    "image": "https://loremflickr.com/640/480/vegetables?lock=251"
+  },
+  {
+    "id": "coral-market",
+    "name": "QMarket Coral Bay",
+    "department": "produce",
+    "departmentLabel": "Produce & Deli",
+    "city": "Canc\u00fan",
+    "country": "Mexico",
+    "priceRange": "$$",
+    "rating": 4.5,
+    "reviews": 610,
+    "blurb": "Fresh fruit, cheese, and a taco counter near the resort's main pool.",
+    "description": "QMarket Coral Bay leans into local produce and a taco counter that runs from lunch through late evening, a favorite quick stop for families between pool sessions.",
+    "departmentHighlights": [
+      "Local fresh fruit",
+      "Taco counter",
+      "Cheese & charcuterie",
+      "Poolside delivery"
+    ],
+    "image": "https://loremflickr.com/640/480/vegetables?lock=252"
+  },
+  {
+    "id": "midtown-pantry",
+    "name": "QMarket Midtown Express",
+    "department": "pantry",
+    "departmentLabel": "Pantry & Pack",
+    "city": "New York",
+    "country": "United States",
+    "priceRange": "$$",
+    "rating": 4.3,
+    "reviews": 880,
+    "blurb": "A compact pantry-and-snacks market built for a fast in-and-out.",
+    "description": "QMarket Midtown Express is a small-footprint store focused on packaged snacks, drinks, and basic toiletries \u2014 built for guests grabbing something on their way out the door, not doing a full grocery run.",
+    "departmentHighlights": [
+      "Packaged snacks & drinks",
+      "Travel-size toiletries",
+      "Self-checkout",
+      "Open 24 hours"
+    ],
+    "image": "https://loremflickr.com/640/480/grocery?lock=253"
+  },
+  {
+    "id": "central-pantry",
+    "name": "QMarket Central Express",
+    "department": "pantry",
+    "departmentLabel": "Pantry & Pack",
+    "city": "Tokyo",
+    "country": "Japan",
+    "priceRange": "$",
+    "rating": 4.4,
+    "reviews": 720,
+    "blurb": "A convenience-style pantry market connected to the Shinjuku Station concourse.",
+    "description": "QMarket Central Express mirrors the convenience-store format popular across Tokyo, with a strong selection of instant meals, snacks, and drinks, plus a small hot-food case.",
+    "departmentHighlights": [
+      "Instant meals & snacks",
+      "Hot food case",
+      "Convenience-store format",
+      "Open 24 hours"
+    ],
+    "image": "https://loremflickr.com/640/480/grocery?lock=254"
+  },
+  {
+    "id": "riviera-cellar",
+    "name": "QMarket Riviera Cellar",
+    "department": "wine",
+    "departmentLabel": "Wine & Spirits",
+    "city": "Nice",
+    "country": "France",
+    "priceRange": "$$$$",
+    "rating": 4.8,
+    "reviews": 340,
+    "blurb": "A curated regional wine cellar inside the Riviera Palace.",
+    "description": "QMarket Riviera Cellar is less a convenience shop and more a proper wine cellar, with a sommelier on staff several afternoons a week for tastings and pairing advice.",
+    "departmentHighlights": [
+      "Curated Proven\u00e7al & Burgundy selection",
+      "In-store tastings",
+      "Sommelier consultations",
+      "Gift packaging & shipping"
+    ],
+    "image": "https://loremflickr.com/640/480/wine?lock=255"
+  },
+  {
+    "id": "lisbon-cellar",
+    "name": "QMarket Lisbon Cellar",
+    "department": "wine",
+    "departmentLabel": "Wine & Spirits",
+    "city": "Lisbon",
+    "country": "Portugal",
+    "priceRange": "$$$",
+    "rating": 4.6,
+    "reviews": 260,
+    "blurb": "Portuguese wine and port, steps from QHotel Express.",
+    "description": "QMarket Lisbon Cellar focuses on Portuguese wine and port, with staff happy to walk guests through the regional differences \u2014 a popular souvenir stop before flying home.",
+    "departmentHighlights": [
+      "Portuguese wine & port",
+      "Regional tasting notes",
+      "Vacuum-sealed travel packaging",
+      "Local spirits selection"
+    ],
+    "image": "https://loremflickr.com/640/480/wine?lock=256"
+  },
+  {
+    "id": "sunview-eats",
+    "name": "QMarket Sunview Ready-to-Eat",
+    "department": "readytoeat",
+    "departmentLabel": "Ready-to-Eat",
+    "city": "Gold Coast",
+    "country": "Australia",
+    "priceRange": "$$",
+    "rating": 4.4,
+    "reviews": 540,
+    "blurb": "Grab-and-go meals and salads near the Sunview water park entrance.",
+    "description": "QMarket Sunview Ready-to-Eat sells fully prepared meals, salads, and sandwiches designed to be eaten within the hour \u2014 ideal for families who don't want to leave the water park for lunch.",
+    "departmentHighlights": [
+      "Grab-and-go meals",
+      "Fresh salads & sandwiches",
+      "Kids' lunch boxes",
+      "Poolside delivery"
+    ],
+    "image": "https://loremflickr.com/640/480/food?lock=257"
+  },
+  {
+    "id": "bangkok-eats",
+    "name": "QMarket Bangkok Ready-to-Eat",
+    "department": "readytoeat",
+    "departmentLabel": "Ready-to-Eat",
+    "city": "Bangkok",
+    "country": "Thailand",
+    "priceRange": "$",
+    "rating": 4.3,
+    "reviews": 470,
+    "blurb": "Prepared Thai dishes and rice boxes near QHotel Easystay.",
+    "description": "QMarket Bangkok Ready-to-Eat sells fresh-made rice boxes and noodle dishes throughout the day, restocked every few hours rather than sitting under a heat lamp.",
+    "departmentHighlights": [
+      "Fresh rice & noodle boxes",
+      "Restocked every few hours",
+      "Vegetarian options daily",
+      "Late-night hours"
+    ],
+    "image": "https://loremflickr.com/640/480/food?lock=258"
+  }
+]

@@ -1,0 +1,12 @@
+/* QRetail — deep plum & champagne gold */
+:root {
+  --color-primary: #3b2354;
+  --color-primary-dark: #281639;
+  --color-accent: #c9a86a;
+  --color-accent-dark: #a98a4a;
+}
+
+.card-media.category-boutique   { background-image: linear-gradient(135deg, #5c3b7a, #3b2354); }
+.card-media.category-dutyfree   { background-image: linear-gradient(135deg, #2e4a5c, #1c303e); }
+.card-media.category-essentials { background-image: linear-gradient(135deg, #6b4a2e, #4a331f); }
+.card-media.category-online     { background-image: linear-gradient(135deg, #3a3a4a, #24242f); }

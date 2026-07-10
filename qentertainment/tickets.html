@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Reserve Your Spot — QEntertainment</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/css/base.css">
+<link rel="stylesheet" href="../qentertainment/css/theme.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="family-bar">
+    <div class="container family-bar-inner">
+      <span class="family-label">The QEnterprises Family</span>
+      <a href="../qenterprises/index.html">QEnterprises</a>
+      <a href="../qhotel/index.html">QHotel</a>
+      <a href="../qrestaurant/index.html">QRestaurant</a>
+      <a href="../qretail/index.html">QRetail</a>
+      <a href="../qentertainment/index.html" class="active">QEntertainment</a>
+      <a href="../qgym/index.html">QGym</a>
+      <a href="../qmarket/index.html">QMarket</a>
+    </div>
+  </div>
+  <nav class="nav">
+    <a href="../qentertainment/index.html" class="nav-brand"><span class="q-mark">Q</span> QEntertainment</a>
+    <ul class="nav-links">
+      <li><a href="../qentertainment/index.html">Home</a></li>
+      <li><a href="../qentertainment/experiences.html">Experiences</a></li>
+      <li><a href="../qentertainment/venues.html">Venues</a></li>
+      <li><a href="../qentertainment/tickets.html" class="nav-cta active">Reserve Your Spot</a></li>
+    </ul>
+  </nav>
+</header>
+
+<section class="hero" style="padding: 64px 0;">
+  <div class="container">
+    <div class="eyebrow">Reserve Your Spot</div>
+    <h1>Reserve your spot.</h1>
+    <p>Pick a venue, your date, time, and party size. This is a demo reservation form — no booking will actually be made.</p>
+  </div>
+</section>
+
+<section>
+  <div class="container" style="max-width: 640px;">
+    <form id="tickets-form">
+      <div class="form-row">
+        <label for="venue-select">Venue</label>
+        <select id="venue-select" required>
+          <option>Loading venues&hellip;</option>
+        </select>
+      </div>
+      <div class="form-grid">
+        <div class="form-row">
+          <label for="tickets-date">Date</label>
+          <input type="date" id="tickets-date" required>
+        </div>
+        <div class="form-row">
+          <label for="tickets-time">Time</label>
+          <input type="time" id="tickets-time" required>
+        </div>
+      </div>
+      <div class="form-row">
+        <label for="tickets-guests">Guests</label>
+        <select id="tickets-guests">
+          <option>1</option>
+          <option selected>2</option>
+          <option>3</option>
+          <option>4</option>
+          <option>5+</option>
+        </select>
+      </div>
+      <div class="form-grid">
+        <div class="form-row">
+          <label for="tickets-name">Full name</label>
+          <input type="text" id="tickets-name" required>
+        </div>
+        <div class="form-row">
+          <label for="tickets-email">Email</label>
+          <input type="email" id="tickets-email" required>
+        </div>
+      </div>
+      <button type="submit" class="btn btn-primary">Request Reservation</button>
+    </form>
+    <div id="tickets-summary" class="card" style="display:none; margin-top: 24px; padding: 20px;"></div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>QEntertainment</h4>
+        <a href="../qentertainment/experiences.html">Experiences</a>
+        <a href="../qentertainment/venues.html">Venues</a>
+        <a href="../qentertainment/tickets.html">Reserve Your Spot</a>
+      </div>
+      <div>
+        <h4>QEnterprises Group</h4>
+        <a href="../qenterprises/index.html">Home</a>
+        <a href="../qenterprises/about.html">About</a>
+        <a href="../qenterprises/careers.html">Careers</a>
+        <a href="../qenterprises/brands.html">Our Brands</a>
+      </div>
+      <div>
+        <h4>Support</h4>
+        <a href="../qenterprises/contact.html">Contact Us</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 QEntertainment, a QEnterprises brand.</span>
+      <span>A demo hospitality &amp; lifestyle conglomerate.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="../qentertainment/js/venues.js"></script>
+</body>
+</html>

@@ -1,0 +1,12 @@
+/* QHotel — deep teal & warm terracotta, distinct from the QEnterprises navy/gold */
+:root {
+  --color-primary: #0f3d3e;
+  --color-primary-dark: #0a2b2c;
+  --color-accent: #d98e4a;
+  --color-accent-dark: #b96f30;
+}
+
+.card-media.tier-luxury  { background-image: linear-gradient(135deg, #7a5a1f, #55400f); }
+.card-media.tier-urban   { background-image: linear-gradient(135deg, #2c3e50, #1b2733); }
+.card-media.tier-family  { background-image: linear-gradient(135deg, #2f6b4f, #1f4a36); }
+.card-media.tier-budget  { background-image: linear-gradient(135deg, #4a6b6b, #324a4a); }
